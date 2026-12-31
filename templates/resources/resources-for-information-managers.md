@@ -58,7 +58,7 @@ Adding citations to data packages allows authors to measure the impact that thei
 
 ## Permissions on a data package
 
-The permissions governing who can make changes to a data package are set in the access control rules of the EML metadata file of the most recent version of a data package. To change the permissions on a data package (add/remove users), the access control rules of the current EML metadata file must be edited and uploaded in a data package revision by one of the users in current list of access control rules. For more information see [Permissions on a Data Package](/templates/resources/access-control.md).
+Permissions governing who can view, edit, or administer a data package are managed through the [Identity and Access Manager (IAM)](/user-guides/iam) without re-uploading an EML file. For step-by-step instructions, see [Working with Permissions](/user-guides/working-with-permissions) and [Permissions on a Data Package](/resources/access-control).
 
 
 ## The EDI Dashboard

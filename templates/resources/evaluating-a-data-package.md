@@ -2,7 +2,7 @@
 
 Evaluating a data package is key to ensuring that it contains a valid, well-formed EML file that accurately describes the data. Evaluations can be performed manually via the EDI Data Portal, or programmatically using the EDIutils R package or the REST API.
 
-Evaluating a data package requires an [EDI account](/templates/resources/information-manager-quickstart.md#sign-up-for-an-edi-account). Other methods of authentication (e.g. Google, ORCID, GitHub) do not allow evaluation.
+Evaluating a data package requires an [Identity and Access Manager (IAM)](/user-guides/iam) EDI-ID added to the "vetted" group (see [Self-Publishing](/resources/self-publishing#how-to-become-a-vetted-user)). Existing legacy EDI accounts remain supported.
 
 To learn more about evaluation and to request new checks, see the [EML Congruence Checker GitHub](https://github.com/EDIorg/ECC).
 
@@ -14,7 +14,7 @@ To evaluate a data package via the [EDI Data Portal](https://portal.edirepositor
 
 ### Login
 
-From the Data Portal, click the **Login** button and enter EDI account credentials.
+From the EDI Data Portal, click the **Login** button and sign in through IAM with your linked identity provider (Google, GitHub, Microsoft, or ORCID) or your existing EDI account.
 
 <img class="screen-shot" src="/static/images/login-portal.png" width="95%">
 
@@ -54,7 +54,7 @@ To evaluate a data package using the [EDIutils](https://docs.ropensci.org/EDIuti
 
 ### Login
 
-Use the [`login()`](https://docs.ropensci.org/EDIutils/reference/login.html) function with EDI account credentials.
+Use the [`login()`](https://docs.ropensci.org/EDIutils/reference/login.html) function to authenticate. For programmatic access with IAM, see the [`EDIutils::login()`](https://docs.ropensci.org/EDIutils/reference/login.html) documentation and [How to Create API Access Keys](/user-guides/working-with-access-keys). Existing legacy EDI accounts remain supported.
 
 ### Evaluating the data package
 

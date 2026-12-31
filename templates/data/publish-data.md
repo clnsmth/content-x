@@ -8,6 +8,6 @@
 
 ## For Information Managers
 
-[**Login**](https://portal.edirepository.org/nis/login.jsp) to your EDI account to upload directly to the repository.
+[**Login**](https://portal.edirepository.org/nis/login.jsp) to the EDI Data Portal through [IAM](https://auth.edirepository.org) (with "vetted" status, or an existing legacy EDI account) to upload directly to the repository.
 
-> For information on obtaining an EDI account see the [resources for information managers](/templates/resources/resources-for-information-managers.md).
+> For information on obtaining "vetted" status for direct upload, see [Self-Publishing](/resources/self-publishing) and [resources for information managers](/resources/resources-for-information-managers).
