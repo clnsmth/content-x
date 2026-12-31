@@ -26,7 +26,13 @@ Both the EDI Data Repository and our data curation services are currently free o
 
 ## Is there a limit to the amount of data I may archive?
 
-No. However, large data volumes will require planning and may require some cost sharing between your project and EDI. For more on publishing large data see [the data package best practices for large datasets](https://ediorg.github.io/data-package-best-practices/guide-special-cases/large-offline.html).
+No strict theoretical limit applies to the total size of a data package. However, practical upload and planning thresholds apply:
+
+* **500 MB** soft limit for manual uploads via the EDI Data Portal, which can be relaxed by contacting the EDI Data Curation Team or bypassed by using [static data links](/resources/uploading-with-static-data-links) or the [**Data Drop**](/user-guides/guide-index#data-drop) service (available to authorized self-publishers).
+* **10 GB** review threshold: if an individual data file or an entire data package exceeds 10 GB, contact [support@edirepository.org](mailto:support@edirepository.org) before starting the upload so EDI can help plan staging review and production ingestion.
+* **500 GB** recommended maximum per individual data file (a single data package may contain multiple data files).
+
+Very large data volumes remain subject to network transfer limits, require advance planning, and may involve cost sharing between your project and EDI, with offline archival available as a fallback. See [Upload size limit](/resources/types-of-contributions#upload-size-limit) and [the data package best practices for large datasets](https://ediorg.github.io/data-package-best-practices/guide-special-cases/large-offline.html) for details.
 
 ## How do I obtain an EDI user account?
 

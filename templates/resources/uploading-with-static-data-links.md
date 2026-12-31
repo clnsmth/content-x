@@ -1,6 +1,6 @@
 # Uploading with Static Data Links
 
-A static URL resolving to a data file can be inserted into the physical/distribution element of an EML file and serve as a data source when uploading to the EDI Data Repository. This can be useful for bypassing the 500 MB size limit of manual uploads on the EDI Data Portal, for facilitating workflow automation, and for handling files that may be too large to transfer directly to a data curator.
+A static URL resolving to a data file can be inserted into the physical/distribution element of an EML file and serve as a data source when uploading to the EDI Data Repository. This can be useful for bypassing the 500 MB soft limit for manual uploads on the EDI Data Portal, for facilitating workflow automation, and for handling files that may be too large to transfer directly to a data curator. If an individual data file or an entire data package exceeds 10 GB, contact [support@edirepository.org](mailto:support@edirepository.org) before starting the upload; EDI recommends a maximum of 500 GB per individual data file (see [Upload size limit](/resources/types-of-contributions#upload-size-limit) for full guidelines, including the [**Data Drop**](/user-guides/guide-index#data-drop) service).
 
 Any static download URLs that do not offer redirects can serve as the data source in an EML document. A locally managed web server or cloud hosting service are both viable options for generating these links. [Box Cloud Storage](https://www.box.com/) is an example cloud service that allows for generating links that do not offer any redirects and are static.
 
@@ -75,7 +75,7 @@ The data table will now be associated with the provided download link. Submit to
 
 ### EMLassemblyline
 
-To insert a download link via [EMLassembylline](https://ediorg.github.io/EMLassemblyline/index.html):
+To insert a download link via [EMLassemblyline](https://ediorg.github.io/EMLassemblyline/index.html):
 
 1. Supply the link as a character string to the `data.table.url` or `other.entity.url` arguments in the [`make_eml()`](https://ediorg.github.io/EMLassemblyline/reference/make_eml.html) function. To add multiple links, supply links as a vector of character strings.
 
@@ -96,4 +96,4 @@ To insert download links manually:
 
 - If creating a data package with ezEML, the easiest way to upload to the EDI Repository is by using the **Send to EDI** tab.
 
-- If you've manually added download links to an EML file or have created a data package with EMLassemblyline, and don't have an EDI User Account, you can submit the EML document by emailing the EDI Curation Team and requesting that they upload it on your behalf. Make sure that every data file in the data package has a direct download link associated with it. There is no need to attach the data files in the email since the download links are listed.
+- If you've manually added download links to an EML file or have created a data package with EMLassemblyline, and do not have ["vetted" self-publishing access](/resources/self-publishing#how-to-become-a-vetted-user) through the Identity and Access Manager (IAM), you can submit the EML document by emailing the EDI Curation Team and requesting that they upload it on your behalf. Make sure that every data file in the data package has a direct download link associated with it. There is no need to attach the data files in the email since the download links are listed.
