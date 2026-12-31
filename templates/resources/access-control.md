@@ -17,7 +17,7 @@ You can also inspect the initial access control rules recorded in the EML metada
 
 <img class="screen-shot" src="/static/images/eml-allow-list-3-users.png" width="65%">
 
-### Legacy EDI account principals
+### Identifying legacy EDI account principals
 
 In EML `<access>` elements, legacy EDI LDAP accounts are identified by the structure of the value in the `<principal>` element:
 
@@ -61,7 +61,7 @@ Add multiple users to the access control rules via the `user.id` parameter of th
 
 ## Publishing updates
 
-In order for the changes to take effect, the revised EML metadata will need to be uploaded to the EDI Data Portal. For more information see the section on [publishing edited data and metadata](/templates/resources/updating-a-data-package#publishing-edited-data-and-metadata).
+For EML `<access>` edits, the revised EML metadata will need to be uploaded to the EDI Data Portal for the changes to take effect (permission updates made in IAM take effect without re-uploading EML). For more information see the section on [publishing edited data and metadata](/templates/resources/updating-a-data-package#publishing-edited-data-and-metadata).
 
 
 

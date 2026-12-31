@@ -36,7 +36,7 @@ For example, the command
 curl -X DELETE 'https://pasta.lternet.edu/package/eml/knb-lter-nin/7?key=ACCESS_KEY_GOES_HERE'
 ```
 
-will "soft delete" all data package revisions of the **knb-lter-nin.7** series in the EDI production environment. Replace `ACCESS_KEY_GOES_HERE` with your API Access Key (or a scoped group access key with sufficient privileges). You may also perform a "soft delete" in the EDI staging environment by replacing `pasta.lternet.edu` with `pasta-s.lternet.edu` in the URL.
+will "soft delete" all data package revisions of the **knb-lter-nin.7** series in the EDI production environment. Replace `ACCESS_KEY_GOES_HERE` with your API Access Key (or a scoped Group Access Key with sufficient privileges). You may also perform a "soft delete" in the EDI staging environment by replacing `pasta.lternet.edu` with `pasta-s.lternet.edu` in the URL.
 
 > Existing legacy EDI LDAP accounts remain supported via HTTP basic authentication (`curl --user 'uid=<USER>,o=EDI,dc=edirepository,dc=org:<PASSWORD>' -X DELETE '<URL>'`).
 
