@@ -6,7 +6,7 @@ Publishing a [data package](/templates/resources/the-data-package.md) in the EDI
 
 >We recommend [creating a test version](/templates/resources/repository-environments.md) of a data package for review before publishing the final version.
 
->Uploading a data package to the EDI Data Repository requires an [EDI account](/templates/resources/information-manager-quickstart.md#sign-up-for-an-edi-account). Other methods of authentication (e.g. Google, ORCID, GitHub) do not allow upload. Most data authors don't upload directly to the EDI Repository but rather publish via the EDI Curation Team.
+>Uploading a data package to the EDI Data Repository requires an [Identity and Access Manager (IAM)](/user-guides/iam) EDI-ID added to the "vetted" group (see [Self-Publishing](/resources/self-publishing#how-to-become-a-vetted-user)). Existing legacy EDI accounts remain supported. Most data authors do not upload directly to the EDI Data Repository, and instead publish through the EDI Curation Team.
 
 [TOC]
 
@@ -16,7 +16,7 @@ The process of publishing via the [EDI Data Portal](https://portal.edirepository
 
 ### Login
 
-From the Data Portal, click the **Login** button and enter EDI account credentials.
+From the EDI Data Portal, click the **Login** button and sign in through IAM with your linked identity provider (Google, GitHub, Microsoft, or ORCID) or your existing EDI account.
 
 <img class="screen-shot" src="/static/images/login-portal.png" width="100%">
 
@@ -74,7 +74,7 @@ Publishing with the [EDIutils](https://docs.ropensci.org/EDIutils/index.html) R 
 
 ### Login
 
-Use the [`login()`](https://docs.ropensci.org/EDIutils/reference/login.html) function with EDI account credentials.
+Use the [`login()`](https://docs.ropensci.org/EDIutils/reference/login.html) function to authenticate. For programmatic access with IAM, see the [`EDIutils::login()`](https://docs.ropensci.org/EDIutils/reference/login.html) documentation and [How to Create API Access Keys](/user-guides/working-with-access-keys). Existing legacy EDI accounts remain supported.
 
 
 ### Reserving a data package identifier

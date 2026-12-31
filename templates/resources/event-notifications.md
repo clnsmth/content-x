@@ -6,7 +6,7 @@ The EDI Event Notification Service allows data users to stay on top of changes i
 
 ## Requirements
 
-* Event notifications are only accessible to EDI account holders. Authentication with Google, ORCID, or GitHub does not grant access to this service.
+* Event notifications require authentication through [Identity and Access Manager (IAM)](/user-guides/iam) (via Google, GitHub, Microsoft, or ORCID) or an [API Access Key](/user-guides/working-with-access-keys) for programmatic access. Existing legacy EDI accounts remain supported.
 * Event notifications are sent as HTTP POST requests, thus requiring the user to have access to a web server capable of receiving the request and then parsing the notification and executing a subsequent process (e.g. workflow).
 
 ## Components

@@ -30,9 +30,9 @@ No. However, large data volumes will require planning and may require some cost 
 
 ## How do I obtain an EDI user account?
 
-EDI user accounts are for data managers providing curation services to a research group and uploading directly to the EDI Data Repository. Please contact us if you feel you are such a data manager. 
+Sign in to the [Identity and Access Manager (IAM)](https://auth.edirepository.org) using Google, GitHub, Microsoft, or ORCID to obtain a unique EDI-ID. Direct upload (self-publishing) to the EDI Data Repository is available to users whose EDI-ID has been added to the "vetted" group; see [Self-Publishing](/resources/self-publishing#how-to-become-a-vetted-user) for how to request access. Existing legacy EDI accounts remain supported.
 
-An EDI user account is not required to submit data to the EDI Data Repository. Google, ORCID, and GitHub account credentials provide access to our online metadata editor [ezEML](https://ezeml.edirepository.org/eml/), which may be used to submit data to EDI. If you do not have any of these accounts then please contact us for guidance on how to proceed data submission.
+"Vetted" status is not required to submit data for curator-assisted publication. Any Google, GitHub, Microsoft, or ORCID account provides access to our online metadata editor [ezEML](https://ezeml.edirepository.org/eml/), where you can prepare and submit data to the EDI Curation Team. If you do not have any of these accounts, please [contact us](/support/contact-us) for guidance on how to proceed.
 
 ## What will happen to my data if EDI loses funding?
 

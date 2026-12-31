@@ -4,7 +4,7 @@ Perform a data package update whenever data or metadata need to be changed or ad
 
 <img src="/static/images/data-package-versioning.png" width="35%">
 
->Note to Information Managers: Be aware of the EML &lt;access> element. Only credentials already specified in an existing version of a data package can be used to publish an update (i.e. to publish edi.10.2, credentials must be specified in edi.10.1). If you are unable to publish a revision for this reason, contact the EDI Curation Team.
+>Note to Information Managers: To publish an update, you must have **Editor** or **Owner** permissions on the existing data package in [IAM](/user-guides/working-with-permissions) (or be listed in the initial EML &lt;access> rules of the previous version). If you are unable to publish a revision due to permissions, ask a package Owner to update access in IAM or contact the EDI Curation Team.
 
 [TOC]
 

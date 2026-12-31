@@ -8,7 +8,7 @@ A quick start guide for Information Managers new to the EDI Data Repository.
 
 ## Sign-up for an EDI Account
 
-An EDI account enables direct upload to the EDI Data Repository and access to advanced features. To get an account, [email the EDI Data Curation Team](/templates/support/contact-us.md) with the subject line "New EDI account request" and brief answers these questions:
+Direct upload to the EDI Data Repository requires an [Identity and Access Manager (IAM)](/user-guides/iam) EDI-ID added to the "vetted" group (see [Self-Publishing](/resources/self-publishing#how-to-become-a-vetted-user)). Sign in to [IAM](https://auth.edirepository.org) using your preferred identity provider (Google, GitHub, Microsoft, or ORCID) to obtain your EDI-ID, then [email the EDI Data Curation Team](/support/contact-us) with the subject line "New self-publishing request", your EDI-ID, and brief answers to these questions:
 
 * What data formats do you plan to publish? (e.g. tabular, spatial, other)
 * What is the total approximate volume of data you would like to publish now? (e.g. megabytes, gigabytes, terabytes)
