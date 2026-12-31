@@ -44,7 +44,7 @@ Some "ancillary" or background data or information may be critical in understand
 
 ### Size of data files
 
-Size is important for up- and download. Consider breaking the data up into smaller manageable units. There is a soft limit of 500 MB when uploading via the EDI Data Portal (which can be avoided by data managers with an EDI account and [uploading with static data links](/templates/resources/uploading-with-static-data-links.md)), and a hard limit of 100 GB. Please [contact us](/templates/support/contact-us.md) if your data publication will exceed either of these limits and we will help you find a solution.
+Size is important for practical upload and download, so consider breaking large datasets into smaller, manageable data files. There is no strict total limit on data package size, though manual uploads via the EDI Data Portal have a soft limit (which Information Managers and authorized self-publishers can bypass using [static data links](/resources/uploading-with-static-data-links) or the [**Data Drop**](/user-guides/guide-index#data-drop) service), and large files or packages have recommended per-file limits and pre-upload coordination requirements. See [Upload size limit](/resources/types-of-contributions#upload-size-limit) and [publishing large datasets](https://ediorg.github.io/data-package-best-practices/guide-special-cases/large-offline.html) for current thresholds and guidelines, or [contact us](/support/contact-us) to plan a large submission.
 
 <img src="/static/images/organize-volume.png" width="25%"> 
 

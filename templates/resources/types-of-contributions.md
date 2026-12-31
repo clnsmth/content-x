@@ -38,9 +38,11 @@ All published data are immediately made open access, and only under specific cir
 
 ## Upload size limit
 
-There is a soft limit of 500 MB and hard limit of 100 GB per data package. The 500 MB limit can be relaxed by contacting the EDI Data Curation Team and avoided entirely by information managers with an EDI account and [uploading with static data links](https://docs.google.com/document/d/1DC403Wd6PfssjPXl-ToRNlC97xcr6kVoTWoFE4R2_bk/edit#heading=h.3yagd380wsrl). For data packages exceeding 100 GB please see the recommendations for [publishing large datasets](https://ediorg.github.io/data-package-best-practices/guide-special-cases/large-offline.html) or [contact us](/templates/support/contact-us.md) to find a solution.
+There is no strict total limit on the size of a data package, though practical upload and network transfer considerations apply. Manual desktop uploads via the EDI Data Portal have a soft limit of 500 MB, which can be relaxed by contacting the EDI Data Curation Team or bypassed by Information Managers and authorized ("vetted") self-publishers using [static data links](/resources/uploading-with-static-data-links) or the [**Data Drop**](/user-guides/guide-index#data-drop) service (see [Self-Publishing](/resources/self-publishing#how-to-become-a-vetted-user) for IAM "vetted" access).
+
+For large datasets, per-file size recommendations, pre-upload coordination thresholds, staging and review practices, and offline data submission options apply. See the recommendations for [publishing large datasets](https://ediorg.github.io/data-package-best-practices/guide-special-cases/large-offline.html) or [contact us](/support/contact-us) to plan a submission.
 
 
 ## Fees
 
-Publication to the EDI Data Repository is currently free of cost for most use cases. If expecting to publish large volumes of data please [contact us](/templates/support/contact-us.md) to negotiate cost sharing.
+Publication to the EDI Data Repository is currently free of cost for most use cases. Very large volumes of data may require advance planning and cost sharing, so please [contact us](/support/contact-us) early to discuss your submission.
