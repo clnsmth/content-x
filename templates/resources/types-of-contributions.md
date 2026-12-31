@@ -38,13 +38,9 @@ All published data are immediately made open access, and only under specific cir
 
 ## Upload size limit
 
-Recent infrastructure upgrades expanded repository capacity, so there is no strict theoretical limit on the total size of a data package. However, practical thresholds and network transfer limits still apply:
+There is no strict total limit on the size of a data package, though practical upload and network transfer considerations apply. Manual desktop uploads via the EDI Data Portal have a soft limit of 500 MB, which can be relaxed by contacting the EDI Data Curation Team or bypassed by Information Managers and authorized ("vetted") self-publishers using [static data links](/resources/uploading-with-static-data-links) or the [**Data Drop**](/user-guides/guide-index#data-drop) service (see [Self-Publishing](/resources/self-publishing#how-to-become-a-vetted-user) for IAM "vetted" access).
 
-* **500 MB manual upload soft limit:** Manual desktop uploads via the EDI Data Portal have a soft limit of 500 MB. This limit can be relaxed by contacting the EDI Data Curation Team, or bypassed by Information Managers and authorized ("vetted") self-publishers using [static data links](/resources/uploading-with-static-data-links) or the [**Data Drop**](/user-guides/guide-index#data-drop) service. See [Self-Publishing](/resources/self-publishing#how-to-become-a-vetted-user) for how to request "vetted" status through the Identity and Access Manager (IAM).
-* **10 GB coordination and review threshold:** If an individual data file or an entire data package exceeds 10 GB, contact [support@edirepository.org](mailto:support@edirepository.org) before starting the upload. Include a brief description or rationale for the dataset, the estimated total size, and the number of data files so EDI can help plan staging review (using truncated data files) and production ingestion.
-* **500 GB recommended per-file maximum:** EDI supports a recommended maximum of 500 GB per individual data file. A single data package may contain multiple data files.
-
-Very large data volumes may require advance planning and cost sharing, and offline data submission remains available as a fallback. See the recommendations for [publishing large datasets](https://ediorg.github.io/data-package-best-practices/guide-special-cases/large-offline.html) or [contact us](/support/contact-us) to plan a submission.
+For large datasets, per-file size recommendations, pre-upload coordination thresholds, staging and review practices, and offline data submission options apply. See the recommendations for [publishing large datasets](https://ediorg.github.io/data-package-best-practices/guide-special-cases/large-offline.html) or [contact us](/support/contact-us) to plan a submission.
 
 
 ## Fees
